@@ -277,7 +277,7 @@ def render(checks, now=None):
             L.append(f"| {nice(c['checked_at_local'])} | {ICON[c['heating']]} | {ICON[c['hot_water']]} | {md(c['agent'])} | {md(c['restart_estimate'])} |")
     L += ["", "</details>", "", "## Reading this", "",
           "- Green means CMTEB lists no problem for these blocks. It is not a measurement of the radiators or the water.",
-          "- Times are Bucharest time. GitHub can start an hourly run late or skip one; skipped hours stay blank.",
+          "- Times are Bucharest time. cron-job.org starts each check at 17 minutes past the hour; missed hours stay blank.",
           "- Data: [every check (CSV)](data/checks.csv) · [events (JSON)](data/events.json)",
           "- To check now: **Actions → Hourly check → Run workflow**.",
           "- To watch other blocks, edit the constants at the top of `monitor.py`.", "",

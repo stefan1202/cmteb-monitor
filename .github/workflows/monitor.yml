@@ -1,7 +1,6 @@
 name: Hourly check
+# Started every hour at :17 by a cron-job.org job (GitHub's own schedule was not firing).
 on:
-  schedule:
-    - cron: "17 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
