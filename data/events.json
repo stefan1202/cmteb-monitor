@@ -1,0 +1,13 @@
+[
+  {
+    "from": "2026-12-21T15:43:19+02:00",
+    "until": null,
+    "status": "low",
+    "heating": "low",
+    "hot_water": "ok",
+    "agent": "Deficienta INC",
+    "cause": "Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.",
+    "restart_estimate": "Nedefinit",
+    "blocks_listed": "M53 M54"
+  }
+]
