@@ -1,3 +1,4 @@
 checked_at_utc,checked_at_local,status,heating,hot_water,blocks_listed,agent,cause,restart_estimate,error
 2026-12-21T13:43:19+00:00,2026-12-21T15:43:19+02:00,low,low,ok,M53 M54,Deficienta INC,Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.,Nedefinit,
 2026-12-21T17:12:09+00:00,2026-12-21T19:12:09+02:00,low,low,ok,M53 M54,Deficienta INC,Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.,Nedefinit,
+2026-12-21T17:17:22+00:00,2026-12-21T19:17:22+02:00,low,low,ok,M53 M54,Deficienta INC,Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD.,Nedefinit,
