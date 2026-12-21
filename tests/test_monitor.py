@@ -17,7 +17,7 @@ def page(*rows):
 class T(unittest.TestCase):
     def test_heating_reduced(self):
         r = m.parse(page(row(NEIGHBOUR + OURS, "Deficienta INC")))
-        self.assertEqual((r["heating"], r["hot_water"], r["blocks_listed"]), ("low", "ok", "M52 M53"))
+        self.assertEqual((r["heating"], r["hot_water"], r["blocks_listed"]), ("low", "ok", "M53 M54"))
     def test_both_stopped(self):
         r = m.parse(page(row(OURS, "Oprire ACC/INC", "21.12.2026 23:30")))
         self.assertEqual((r["heating"], r["hot_water"], r["restart_estimate"]), ("off", "off", "21.12.2026 23:30"))
@@ -28,6 +28,12 @@ class T(unittest.TestCase):
         self.assertEqual(m.parse(page(row(NEIGHBOUR, "Oprire ACC/INC")))["status"], "ok")
     def test_other_diacritics(self):
         self.assertEqual(m.parse(page(row(OURS.replace("ş", "ș"), "Oprire INC")))["heating"], "off")
+    def test_block_on_another_street_is_ignored(self):
+        z = "Punct termic: <strong>X</strong> -- 2 blocuri<br>• Str Panait Cerna - bl. M54<br>• Str Alta - bl. M53<br>"
+        self.assertEqual(m.parse(page(row(z, "Oprire INC")))["status"], "ok")
+    def test_only_one_block_listed(self):
+        z = "Punct termic: <strong>3 Mărăşeşti</strong> -- 1 blocuri<br>• Str Ştefan Octavian Iosif - bl. M51, M54<br>"
+        self.assertEqual(m.parse(page(row(z, "Oprire INC")))["blocks_listed"], "M54")
     def test_empty_table_is_ok(self):
         self.assertEqual(m.parse(page())["status"], "ok")
     def test_broken_page_is_an_error(self):
