@@ -38,7 +38,7 @@
 <rect x="480" y="92" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="506" y="92" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="532" y="92" width="24" height="24" rx="4" fill="#242424"/>
-<rect x="558" y="92" width="24" height="24" rx="4" fill="#242424"/>
+<rect x="558" y="92" width="24" height="24" rx="4" fill="#fbb315"/><text x="570.0" y="108.5" font-size="13" font-weight="700" text-anchor="middle" fill="#0b0b0b">!</text>
 <rect x="584" y="92" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="610" y="92" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="636" y="92" width="24" height="24" rx="4" fill="#242424"/>
@@ -397,7 +397,7 @@
 <rect x="480" y="536" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="506" y="536" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="532" y="536" width="24" height="24" rx="4" fill="#242424"/>
-<rect x="558" y="536" width="24" height="24" rx="4" fill="#242424"/>
+<rect x="558" y="536" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="584" y="536" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="610" y="536" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="636" y="536" width="24" height="24" rx="4" fill="#242424"/>
