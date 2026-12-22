@@ -40,7 +40,7 @@
 <rect x="532" y="92" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="558" y="92" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="584" y="92" width="24" height="24" rx="4" fill="#0aac23"/>
-<rect x="610" y="92" width="24" height="24" rx="4" fill="#242424"/>
+<rect x="610" y="92" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="636" y="92" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="662" y="92" width="24" height="24" rx="4" fill="#242424"/>
 <text x="56" y="134" font-size="11" text-anchor="end" fill="#9c9c9c">21 Dec</text>
@@ -399,7 +399,7 @@
 <rect x="532" y="536" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="558" y="536" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="584" y="536" width="24" height="24" rx="4" fill="#0aac23"/>
-<rect x="610" y="536" width="24" height="24" rx="4" fill="#242424"/>
+<rect x="610" y="536" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="636" y="536" width="24" height="24" rx="4" fill="#242424"/>
 <rect x="662" y="536" width="24" height="24" rx="4" fill="#242424"/>
 <text x="56" y="578" font-size="11" text-anchor="end" fill="#9c9c9c">21 Dec</text>
