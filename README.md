@@ -6,7 +6,7 @@ Sector 3 · Punct termic **3 Mărăşeşti** · checked hourly against [CMTEB](h
 
 | Heating | Hot water | Last successful check |
 |---|---|---|
-| 🟢 **No issue listed** | 🟢 **No issue listed** | 23 Dec 2026 16:17 |
+| 🟢 **No issue listed** | 🟢 **No issue listed** | 23 Dec 2026 17:17 |
 
 ## Last 14 days, hour by hour
 
@@ -17,8 +17,8 @@ Sector 3 · Punct termic **3 Mărăşeşti** · checked hourly against [CMTEB](h
 
 | Checks with a problem | 24 hours | 7 days | 30 days |
 |---|---|---|---|
-| Heating | 0 of 24 | 13 of 48 | 13 of 48 |
-| Hot water | 0 of 24 | 0 of 48 | 0 of 48 |
+| Heating | 0 of 24 | 13 of 49 | 13 of 49 |
+| Hot water | 0 of 24 | 0 of 49 | 0 of 49 |
 
 ## Events
 
@@ -33,6 +33,7 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 
 | Checked | Heating | Hot water | CMTEB status | Estimated restart |
 |---|---|---|---|---|
+| 23 Dec 2026 17:17 | 🟢 | 🟢 | – | – |
 | 23 Dec 2026 16:17 | 🟢 | 🟢 | – | – |
 | 23 Dec 2026 15:17 | 🟢 | 🟢 | – | – |
 | 23 Dec 2026 14:17 | 🟢 | 🟢 | – | – |
@@ -80,7 +81,6 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 | 21 Dec 2026 20:17 | 🟠 | 🟢 | Deficienta INC | Nedefinit |
 | 21 Dec 2026 19:17 | 🟠 | 🟢 | Deficienta INC | Nedefinit |
 | 21 Dec 2026 19:12 | 🟠 | 🟢 | Deficienta INC | Nedefinit |
-| 21 Dec 2026 15:43 | 🟠 | 🟢 | Deficienta INC | Nedefinit |
 
 </details>
 
