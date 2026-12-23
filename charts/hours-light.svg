@@ -20,7 +20,7 @@
 <text x="622.0" y="84" font-size="11" text-anchor="middle" fill="#666666">21</text>
 <text x="56" y="108" font-size="11" text-anchor="end" fill="#666666">24 Dec</text>
 <rect x="64" y="92" width="24" height="24" rx="4" fill="#0aac23"/>
-<rect x="90" y="92" width="24" height="24" rx="4" fill="#f3f3f3"/>
+<rect x="90" y="92" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="116" y="92" width="24" height="24" rx="4" fill="#f3f3f3"/>
 <rect x="142" y="92" width="24" height="24" rx="4" fill="#f3f3f3"/>
 <rect x="168" y="92" width="24" height="24" rx="4" fill="#f3f3f3"/>
@@ -379,7 +379,7 @@
 <text x="622.0" y="528" font-size="11" text-anchor="middle" fill="#666666">21</text>
 <text x="56" y="552" font-size="11" text-anchor="end" fill="#666666">24 Dec</text>
 <rect x="64" y="536" width="24" height="24" rx="4" fill="#0aac23"/>
-<rect x="90" y="536" width="24" height="24" rx="4" fill="#f3f3f3"/>
+<rect x="90" y="536" width="24" height="24" rx="4" fill="#0aac23"/>
 <rect x="116" y="536" width="24" height="24" rx="4" fill="#f3f3f3"/>
 <rect x="142" y="536" width="24" height="24" rx="4" fill="#f3f3f3"/>
 <rect x="168" y="536" width="24" height="24" rx="4" fill="#f3f3f3"/>
