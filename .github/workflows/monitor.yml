@@ -30,3 +30,26 @@ jobs:
         run: |
           echo "::error::CMTEB could not be read. The failure is logged in data/checks.csv."
           exit 1
+
+  # Publishes site/index.html to GitHub Pages after every check.
+  publish:
+    needs: check
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v4
