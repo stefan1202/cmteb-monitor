@@ -6,7 +6,13 @@ Sector 3 · Punct termic **3 Mărăşeşti** · checked hourly against [CMTEB](h
 
 | Heating | Hot water | Last successful check |
 |---|---|---|
-| 🟢 **No issue listed** | 🟢 **No issue listed** | 24 Dec 2026 09:17 |
+| 🟠 **Reduced** | 🟢 **No issue listed** | 24 Dec 2026 10:17 |
+
+- **CMTEB status:** Deficienta INC
+- **Cause:** Parametri insuficienti livrati de catre CTE SUD.
+- **Estimated restart:** 24.12.2026 23:30
+- **Blocks listed:** M53 M54
+- **This notice first seen:** 24 Dec 2026 10:17
 
 ## Last 14 days, hour by hour
 
@@ -17,8 +23,8 @@ Sector 3 · Punct termic **3 Mărăşeşti** · checked hourly against [CMTEB](h
 
 | Checks with a problem | 24 hours | 7 days | 30 days |
 |---|---|---|---|
-| Heating | 0 of 25 | 13 of 65 | 13 of 65 |
-| Hot water | 0 of 25 | 0 of 65 | 0 of 65 |
+| Heating | 1 of 24 | 14 of 66 | 14 of 66 |
+| Hot water | 0 of 24 | 0 of 66 | 0 of 66 |
 
 ## Events
 
@@ -26,13 +32,15 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 
 | From | Until | Heating | Hot water | Cause | Estimated restart |
 |---|---|---|---|---|---|
-| 22 Dec 2026 06:17 | now | 🟢 No issue listed | 🟢 No issue listed | – | – |
+| 24 Dec 2026 10:17 | now | 🟠 Reduced | 🟢 No issue listed | Parametri insuficienti livrati de catre CTE SUD. | 24.12.2026 23:30 |
+| 22 Dec 2026 06:17 | 24 Dec 2026 10:17 | 🟢 No issue listed | 🟢 No issue listed | – | – |
 | 21 Dec 2026 15:43 | 22 Dec 2026 06:17 | 🟠 Reduced | 🟢 No issue listed | Lipsa parametri pentru livrare încălzire furnizati de catre CTE SUD. | Nedefinit |
 
 <details><summary>Last 48 hourly checks</summary>
 
 | Checked | Heating | Hot water | CMTEB status | Estimated restart |
 |---|---|---|---|---|
+| 24 Dec 2026 10:17 | 🟠 | 🟢 | Deficienta INC | 24.12.2026 23:30 |
 | 24 Dec 2026 09:17 | 🟢 | 🟢 | – | – |
 | 24 Dec 2026 08:17 | 🟢 | 🟢 | – | – |
 | 24 Dec 2026 07:17 | 🟢 | 🟢 | – | – |
@@ -80,7 +88,6 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 | 22 Dec 2026 13:17 | 🟢 | 🟢 | – | – |
 | 22 Dec 2026 12:17 | 🟢 | 🟢 | – | – |
 | 22 Dec 2026 11:17 | 🟢 | 🟢 | – | – |
-| 22 Dec 2026 10:17 | 🟢 | 🟢 | – | – |
 
 </details>
 
