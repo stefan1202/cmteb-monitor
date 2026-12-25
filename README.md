@@ -6,7 +6,7 @@ Sector 3 · Punct termic **3 Mărăşeşti** · checked hourly against [CMTEB](h
 
 | Heating | Hot water | Last successful check |
 |---|---|---|
-| 🟢 **No issue listed** | 🟢 **No issue listed** | 25 Dec 2026 20:17 |
+| 🟢 **No issue listed** | 🟢 **No issue listed** | 25 Dec 2026 21:17 |
 
 ## Last 14 days, hour by hour
 
@@ -17,8 +17,8 @@ Sector 3 · Punct termic **3 Mărăşeşti** · checked hourly against [CMTEB](h
 
 | Checks with a problem | 24 hours | 7 days | 30 days |
 |---|---|---|---|
-| Heating | 10 of 24 | 35 of 101 | 35 of 101 |
-| Hot water | 0 of 24 | 0 of 101 | 0 of 101 |
+| Heating | 9 of 24 | 35 of 102 | 35 of 102 |
+| Hot water | 0 of 24 | 0 of 102 | 0 of 102 |
 
 ## Events
 
@@ -37,6 +37,7 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 
 | Checked | Heating | Hot water | CMTEB status | Estimated restart |
 |---|---|---|---|---|
+| 25 Dec 2026 21:17 | 🟢 | 🟢 | – | – |
 | 25 Dec 2026 20:17 | 🟢 | 🟢 | – | – |
 | 25 Dec 2026 19:17 | 🟢 | 🟢 | – | – |
 | 25 Dec 2026 18:17 | 🟢 | 🟢 | – | – |
@@ -84,7 +85,6 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 | 24 Dec 2026 01:17 | 🟢 | 🟢 | – | – |
 | 24 Dec 2026 00:17 | 🟢 | 🟢 | – | – |
 | 23 Dec 2026 23:17 | 🟢 | 🟢 | – | – |
-| 23 Dec 2026 22:17 | 🟢 | 🟢 | – | – |
 
 </details>
 
