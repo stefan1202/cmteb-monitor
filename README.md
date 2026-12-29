@@ -6,13 +6,13 @@ Sector 3 · Punct termic **3 Mărăşeşti** · checked hourly against [CMTEB](h
 
 | Heating | Hot water | Last successful check |
 |---|---|---|
-| 🟠 **Reduced** | 🟢 **No issue listed** | 29 Dec 2026 17:17 |
+| 🟠 **Reduced** | 🟢 **No issue listed** | 29 Dec 2026 18:17 |
 
 - **CMTEB status:** Deficienta INC
 - **Cause:** Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD
-- **Estimated restart:** 29.12.2026 18:00
+- **Estimated restart:** 29.12.2026 23:30
 - **Blocks listed:** M53 M54
-- **This notice first seen:** 29 Dec 2026 12:17
+- **This notice first seen:** 29 Dec 2026 18:17
 
 ## Last 14 days, hour by hour
 
@@ -23,8 +23,8 @@ Sector 3 · Punct termic **3 Mărăşeşti** · checked hourly against [CMTEB](h
 
 | Checks with a problem | 24 hours | 7 days | 30 days |
 |---|---|---|---|
-| Heating | 6 of 24 | 28 of 169 | 41 of 194 |
-| Hot water | 0 of 24 | 0 of 169 | 0 of 194 |
+| Heating | 7 of 24 | 29 of 169 | 42 of 195 |
+| Hot water | 0 of 24 | 0 of 169 | 0 of 195 |
 
 ## Events
 
@@ -32,7 +32,8 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 
 | From | Until | Heating | Hot water | Cause | Estimated restart |
 |---|---|---|---|---|---|
-| 29 Dec 2026 12:17 | now | 🟠 Reduced | 🟢 No issue listed | Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD | 29.12.2026 18:00 |
+| 29 Dec 2026 18:17 | now | 🟠 Reduced | 🟢 No issue listed | Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD | 29.12.2026 23:30 |
+| 29 Dec 2026 12:17 | 29 Dec 2026 18:17 | 🟠 Reduced | 🟢 No issue listed | Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD | 29.12.2026 18:00 |
 | 25 Dec 2026 07:17 | 29 Dec 2026 12:17 | 🟢 No issue listed | 🟢 No issue listed | – | – |
 | 25 Dec 2026 00:17 | 25 Dec 2026 07:17 | 🟠 Reduced | 🟢 No issue listed | Lipsă parametri pentru livrare încălzire furnizați de către CTE SUD. | 25.12.2026 23:30 |
 | 24 Dec 2026 11:17 | 25 Dec 2026 00:17 | 🟠 Reduced | 🟢 No issue listed | Lipsă parametri pentru livrare încălzire furnizați de către CTE SUD. | 24.12.2026 23:30 |
@@ -44,6 +45,7 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 
 | Checked | Heating | Hot water | CMTEB status | Estimated restart |
 |---|---|---|---|---|
+| 29 Dec 2026 18:17 | 🟠 | 🟢 | Deficienta INC | 29.12.2026 23:30 |
 | 29 Dec 2026 17:17 | 🟠 | 🟢 | Deficienta INC | 29.12.2026 18:00 |
 | 29 Dec 2026 16:17 | 🟠 | 🟢 | Deficienta INC | 29.12.2026 18:00 |
 | 29 Dec 2026 15:17 | 🟠 | 🟢 | Deficienta INC | 29.12.2026 18:00 |
@@ -91,7 +93,6 @@ A new row appears whenever CMTEB's notice for these blocks changes.
 | 27 Dec 2026 21:17 | 🟢 | 🟢 | – | – |
 | 27 Dec 2026 20:17 | 🟢 | 🟢 | – | – |
 | 27 Dec 2026 19:17 | 🟢 | 🟢 | – | – |
-| 27 Dec 2026 18:17 | 🟢 | 🟢 | – | – |
 
 </details>
 
