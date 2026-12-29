@@ -78,13 +78,24 @@
   },
   {
     "from": "2026-12-29T18:17:23+02:00",
-    "until": null,
+    "until": "2026-12-29T23:17:22+02:00",
     "status": "low",
     "heating": "low",
     "hot_water": "ok",
     "agent": "Deficienta INC",
     "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD",
     "restart_estimate": "29.12.2026 23:30",
+    "blocks_listed": "M53 M54"
+  },
+  {
+    "from": "2026-12-29T23:17:22+02:00",
+    "until": null,
+    "status": "low",
+    "heating": "low",
+    "hot_water": "ok",
+    "agent": "Deficienta INC",
+    "cause": "Lipsa parametri pentru livrare încălzire livrati de catre CTE SUD.",
+    "restart_estimate": "Nedefinit",
     "blocks_listed": "M53 M54"
   }
 ]
